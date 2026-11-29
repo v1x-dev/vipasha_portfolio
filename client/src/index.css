@@ -1,0 +1,8 @@
+@import "tailwindcss";
+@theme {
+  --color-lime: #b4e01f;   /* accent color (from the bird image) */
+  --color-limed: #6d9300;  /* darker lime for text on white */
+}
+html { scroll-behavior: smooth; }
+section { scroll-margin-top: 4.5rem; }
+body { background: #cfcfcf; color: #111; font-family: 'Segoe UI', system-ui, sans-serif; }
