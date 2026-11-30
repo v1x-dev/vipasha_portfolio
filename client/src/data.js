@@ -39,9 +39,9 @@ export const EXPERIENCE = [
 
 // Fallback list, used if the backend is not running. The live list comes from MongoDB (see server/seed.js).
 export const PROJECTS = [
-  { title: 'AI Voice Agent – Hair Coaction', cat: 'AI', desc: 'ElevenLabs voice assistant that answers customer queries and guides visitors.',img:'/images/voice-agent.png',tall:true },
-  { title: 'Dental Dark', cat: 'Full Stack', desc: 'React, Node, Express, MongoDB: auth, contact forms, APIs (in progress).',img:'/images/dental-dark.png',tall:false },
-  { title: 'Berry Bliss', cat: 'Full Stack', desc: 'Full stack bakery website with a landing page and cake menu.', img: '/images/berry.jpg', tall: true },
-  { title: 'Campus Explore', cat: 'Frontend', desc: 'Interactive campus map with Leaflet and OpenStreetMap markers.', img: '/images/campus.jpg',tall:true },
-  { title: 'Marquee Strip', cat: 'Frontend', desc: 'Continuous scrolling marquee using CSS keyframes.',video:'/images/vedio.mp4',tall:true },
+  { title: 'AI Voice Agent – Hair Coaction', cat: 'AI', desc: 'ElevenLabs voice assistant that answers customer queries and guides visitors.',img:'/images/voice-agent.png',tall:true,github: "https://github.com/username/campus-explore", },
+  { title: 'Dental Dark', cat: 'Full Stack', desc: 'React, Node, Express, MongoDB: auth, contact forms, APIs (in progress).',img:'/images/dental-dark.png',tall:false,github: "https://github.com/v1x-dev/dentry-dark", },
+  { title: 'Berry Bliss', cat: 'Full Stack', desc: 'Full stack bakery website with a landing page and cake menu.', img: '/images/berry.jpg', tall: true,github: "https://github.com/username/campus-explore", },
+  { title: 'Campus Explore', cat: 'Frontend', desc: 'Interactive campus map with Leaflet and OpenStreetMap markers.', img: '/images/campus.jpg',tall:true,github: "https://github.com/username/campus-explore", },
+  { title: 'Marquee Strip', cat: 'Frontend', desc: 'Continuous scrolling marquee using CSS keyframes.',video:'/images/vedio.mp4',tall:true,github: "https://github.com/username/campus-explore", },
 ]

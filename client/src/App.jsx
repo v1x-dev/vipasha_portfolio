@@ -121,7 +121,16 @@ function Portfolio() {
               : p.img
                 ? <img src={p.img} alt={p.title} className={`w-full bg-neutral-900 ${p.tall ? 'h-44 object-cover object-top' : ''}`} />
                 : <div className="h-28 bg-gradient-to-br from-neutral-900 via-lime/40 to-lime" />}
-            <div className="p-4"><b>{p.title}</b><p className="text-sm text-neutral-600">{p.desc}</p></div>
+            <div className="p-4"><b>{p.title}</b><p className="text-sm text-neutral-600">{p.desc}</p>  {p.github && (
+    <a
+      href={p.github}
+      target="_blank"
+      rel="noopener noreferrer"
+      className="mt-3 inline-block rounded bg-neutral-900 px-4 py-2 text-sm text-white hover:bg-neutral-700"
+    >
+      View on GitHub ↗
+    </a>
+  )}</div>
           </article>
         ))}
       </div>
