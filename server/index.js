@@ -4,10 +4,19 @@ import cors from 'cors'
 import mongoose from 'mongoose'
 import { Message, Project } from './models.js'
 
+// const app = express()
+// app.use(cors({ origin: process.env.CLIENT_URL || '*' }))
+// app.use(express.json({ limit: '20kb' }))
 const app = express()
-app.use(cors({ origin: process.env.CLIENT_URL || '*' }))
-app.use(express.json({ limit: '20kb' }))
 
+app.use(cors({
+  origin: [
+    'https://vipasha-portfolio.vercel.app',
+    'https://vipasha-portfolio-m8l4d5b8o-v1x-dev.vercel.app'
+  ]
+}))
+
+app.use(express.json({ limit: '20kb' }))
 app.get('/api/health', (_req, res) => res.json({ ok: true }))
 
 // Portfolio projects (stored in MongoDB)
